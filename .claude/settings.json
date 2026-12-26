@@ -14,7 +14,20 @@
       "Bash(echo \"---EXIT: $?---\")",
       "Bash(SECRET_PASSWORD=040703 pnpm encrypt)",
       "Bash(python3 -)",
-      "Bash(python3 -c ' *)"
+      "Bash(python3 -c ' *)",
+      "Bash(curl -sL \"https://api.github.com/repos/Cabbage74/Cabbage74.github.io/actions/jobs/107730376851/logs\")",
+      "Bash(curl -s \"https://api.github.com/repos/Cabbage74/Cabbage74.github.io/pages/builds\")",
+      "Bash(curl -s \"https://api.github.com/repos/Cabbage74/Cabbage74.github.io/pages\")",
+      "Bash(git -C /Users/bytedance/Cabbage74.github.io remote -v)",
+      "Bash(git ls-remote *)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code} %{url_effective}\\\\n\" -L \"https://cabbage74.github.io/\")",
+      "Bash(curl -s \"https://cabbage74.github.io/\")",
+      "Bash(git -C /Users/bytedance/Cabbage74.github.io show --stat b77bc48)",
+      "Bash(git -C /Users/bytedance/Cabbage74.github.io show b77bc48)",
+      "Bash(curl -s \"https://cabbage74.github.io/about/\")",
+      "Bash(curl -s \"https://cabbage74.github.io/posts/\")",
+      "Bash(curl -s \"https://www.githubstatus.com/api/v2/summary.json\")",
+      "Bash(curl -s \"https://www.githubstatus.com/api/v2/incidents.json\")"
     ]
   }
 }
