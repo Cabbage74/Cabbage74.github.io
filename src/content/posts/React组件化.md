@@ -122,7 +122,7 @@ export default defineConfig({
 </html>
 ```
 
-对于文字实验室text\-lab\.html这个文件，现在是vanilla的写法。html把页面结构写的很长，而且要写新的一页还是得写这么长。
+对于文字实验室text\-lab\.html这个文件，现在是vanilla的写法。html把页面结构写得很长，而且要写新的一页还是得写这么长。
 
 其实可以按导航Nav、输入卡片InputCard等拆成可复用的组件。很多页面可以复用导航Nav。
 
