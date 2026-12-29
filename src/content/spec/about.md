@@ -1,12 +1,12 @@
-Hi！这是 Cabbage74 的 Blog，我的真名是孙书航。
+Hi！一定是出于某种缘分才让你找到这个博客！
 
 我会在这里整理一些技术文章，主要是为了抗遗忘。
 
-我也会把这里当一个碎碎念记录生活的空间。毕竟朋友圈是 Push To All 模式，而我更希望我的生活动态只被关心我的人主动 Pull 过去。
+我也会把这里当一个碎碎念记录生活的空间。
 
-下面是更多我的信息。看到很多学术大牛都整英文的个人主页，于是我便也这么做了，哈哈～
+毕竟朋友圈是 Push To All 模式，而我更希望我的生活动态只被关心我的人主动 Pull 过去。
 
----
+下面是更多我的信息。看到很多学术大牛都整英文的个人主页，于是我也东施效颦一下，哈哈～
 
 # Shuhang Sun | Cabbage74
 
@@ -24,7 +24,7 @@ I have been playing Clash of Clans for a really long time.
 
 ByteDance, R&D Intern, 2026 / 2027. Worked on backend systems for short dramas.
 
-Momenta, R&D Intern, 2026. Worked on Data Infrastructure.
+Momenta, R&D Intern, 2026. Worked on data infrastructure.
 
 MatrixOrigin, R&D Intern, 2025. Worked on MatrixOne, an open-source distributed database.
 
