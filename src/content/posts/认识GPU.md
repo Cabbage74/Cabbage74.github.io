@@ -1,7 +1,7 @@
 ---
-title: 认识GPU（施工中）
+title: 初识GPU
 published: 2026-08-24
-description: '尝试从完全不懂到假装能懂...'
+description: '尝试从完全不懂到假装懂一丢丢...'
 image: ''
 tags: [AI]
 draft: false
@@ -245,7 +245,3 @@ $\frac{35.6\text{ TFLOPS}}{936\text{ GB/s}}\approx38\text{ FLOP/byte}$
 Prefill阶段其实就像是一次batch_size比较大的Decode，这就解释了为什么它是Compute-bound的。
 
 对应Decode阶段，batch_size是1，它是Memory-bound的。
-
-## FP32、FP16、BF16 和 Tensor Core
-
-## kernel、thread、warp、thread block 和 SM
