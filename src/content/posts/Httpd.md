@@ -3,7 +3,7 @@ title: Httpd
 published: 2026-08-12
 description: 'JYY OS 2026 M7'
 image: ''
-tags: [OS]
+tags: [JYY OS]
 draft: false
 lang: ''
 ---

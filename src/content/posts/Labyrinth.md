@@ -3,7 +3,7 @@ title: Labyrinth
 published: 2026-07-23
 description: 'JYY OS 2026 M1'
 image: ''
-tags: [OS]
+tags: [JYY OS]
 draft: false
 lang: ''
 ---
